@@ -1,5 +1,8 @@
-# TKScript
-Python写的一些常用的安全脚本，之后的有空再上传上来。
+# TKScript · Python 网络与安全练习
+
+TKScript 是一组 Python 网络编程与安全研究练习，按信息收集、网络编程及其他实验主题整理。
+
+TKScript is a collection of Python exercises in network programming and security research, organized by topic.
 
 
 ## 金融与量化项目 | Finance and Quantitative Projects
