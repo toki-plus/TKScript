@@ -1,15 +1,21 @@
-# TKScript · Python 网络与安全练习
+# TKScript · Python 网络编程与安全练习
 
-TKScript 是一组 Python 网络编程与安全研究练习，按信息收集、网络编程及其他实验主题整理。
+[English](./README_en.md)
 
-TKScript is a collection of Python exercises in network programming and security research, organized by topic.
+一份按主题整理的 Python 学习仓库。适合想复习网络编程基础、比较并发写法，或找小例子理解应用怎样收发数据的读者。
 
+## 从哪里开始
 
-## 金融与量化项目 | Finance and Quantitative Projects
+- 想了解网络请求与连接，可以先看 [网络编程](./网络编程/)。
+- 想复习进程、线程和协程的差别，可以看 [并发练习](./进程线程协程/)。
+- 其他目录记录历史学习主题。每个文件都是独立的练习，运行条件随示例而异。
 
-如果你也关注金融市场、量化交易或交易工具，欢迎查看我在 [TokiQuantLab](https://github.com/TokiQuantLab) 发布的项目。
+仓库保留的是学习材料，使用范围限于自己的设备和得到授权的环境。想把这些基础例子留作参考，欢迎点个 Star。
 
-I share financial market research and quantitative trading tools at [TokiQuantLab](https://github.com/TokiQuantLab).
+## 许可证
 
-- [Toki Finance Daily · 财经日报](https://github.com/TokiQuantLab/toki-finance-daily) — 财经新闻、经济日历与市场数据，整理成日报长图和研究网页。 Market news, economic events, and technical data.
-- [TokiQuantLab EA · MT5 交易助手](https://github.com/TokiQuantLab/toki-mt5-trading-assistant) — 在 MT5 图表上绘图、分批挂单和管理仓位，提供模拟账户体验版。 MT5 charting, batch orders, and position management for demo accounts.
+[LICENSE](./LICENSE)
+
+## 作者主页
+
+[在 Toki 的 GitHub 主页查看其他作品](https://github.com/toki-plus)。
